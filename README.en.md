@@ -82,6 +82,4 @@ Add it to the current `desktop` profile (`dsh-cost-meter-rmb`) following the DSH
 
 ## Development verification
 
-- `node --test ../tests/cost-meter.test.mjs` (run from this directory) covers official rates, peak/off-peak boundaries and holidays, the actual peak/off-peak split, 7-decimal rounding, replacement and accumulation across retries, `messageId → Turn` mapping, placement next to the reply time, hover explanations, top-level panel positioning and bottom-edge flipping, Esc and outside-click closing, unpriced markers, checkpoint fingerprints, Host-to-Client rendering, and locale resources.
-- `node --check index.js`, `node --check pricing.js`, and `node --check client.js` check syntax.
-- Runtime dependencies are DSH `0.3.0-rc.5`'s `sessionProjections`, `slots`, and `locale` contracts. No additional npm dependencies or build step are required.
+- Runtime dependencies are DSH's `sessionProjections`, `slots`, and `locale` contracts; `engines.dsh` is declared as `^0.3.0-rc.5 || ^0.4.0-rc.2`, covering both the 0.3 and 0.4 release lines (verified on `0.3.0-rc.5` and `0.4.0-rc.2`). No additional npm dependencies or build step are required.

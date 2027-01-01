@@ -81,6 +81,4 @@ Host 端从 Session 日志里**提供方上报的 usage** 逐条计价：普通�
 
 ## 开发验证
 
-- `node --test ../tests/cost-meter.test.mjs`（在本目录运行）覆盖官方价目、高峰/空闲边界与节假日、高峰/非高峰实际费用拆分、7 位小数舍入、重试替换/累计、messageId→Turn 映射、回复时间右侧槽位与悬浮说明、顶层明细浮层定位/底部翻转/Esc/外部点击、未定价标记、检查点配置指纹、Host→Client 展示和语言资源。
-- `node --check index.js`、`node --check pricing.js`、`node --check client.js` 检查语法。
-- 运行时依赖为 DSH `0.3.0-rc.5` 的 `sessionProjections`、`slots`、`locale` 契约；无需额外 npm 依赖或构建步骤。
+- 运行时依赖 DSH 的 `sessionProjections`、`slots`、`locale` 契约；`engines.dsh` 声明为 `^0.3.0-rc.5 || ^0.4.0-rc.2`，同时兼容 0.3 与 0.4 两条版本线（已在 `0.3.0-rc.5` 与 `0.4.0-rc.2` 上验证）。无需额外 npm 依赖或构建步骤。

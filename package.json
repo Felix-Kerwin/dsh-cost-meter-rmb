@@ -1,6 +1,6 @@
 {
   "name": "dsh-cost-meter-rmb",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "private": true,
   "type": "module",
   "description": "Displays the running yuan cost of the current DSH conversation and the cost of each completed turn, to seven decimal places.",
@@ -37,6 +37,6 @@
     }
   },
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": "^0.3.0-rc.5 || ^0.4.0-rc.2"
   }
 }
