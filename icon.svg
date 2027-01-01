@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="dshCostMeterCoin" x1="8" y1="5" x2="29" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#35BFA0"/>
+      <stop offset="1" stop-color="#147B69"/>
+    </linearGradient>
+  </defs>
+  <circle cx="18" cy="18" r="13" fill="url(#dshCostMeterCoin)"/>
+  <circle cx="18" cy="18" r="10.5" fill="none" stroke="#D9FFF4" stroke-opacity="0.55" stroke-width="1.1"/>
+  <path d="M11.5 11.3 18 18.5l6.5-7.2M18 18.5v10M11.9 19.2h12.2M11.9 23.1h12.2" fill="none" stroke="#F6FFFC" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation cost meter",
+    "description": "Shows the current conversation's estimated running cost below the composer and each completed turn's cost to the right of its reply time, in CNY with 7 decimal places. Select an amount to see the actual peak-hour and off-peak spend plus token usage; hover over an amount for pricing rules and the billing period. Estimates use DeepSeek's published API list prices. Models without a configured price are flagged and excluded from the amount."
+  }
+}
