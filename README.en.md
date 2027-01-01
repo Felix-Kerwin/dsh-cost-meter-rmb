@@ -35,7 +35,6 @@ The built-in rates apply to the official DeepSeek routes `deepseek-account/*` an
 
 - **Off-peak prices are half of the rates above.**
 - Peak hours are **Monday through Friday, 09:00–12:00 and 14:00–18:00 Beijing time (Asia/Shanghai)**. All other hours, weekends, and Chinese public holidays are off-peak.
-- The plugin bundles Chinese public holidays for 2026 and 2027 from the State Council General Office notices [国办发明电〔2025〕7号](https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm) and [国办发明电〔2026〕10号](https://www.gov.cn/zhengce/content/202611/content_7085101.htm). A weekend made into a working day by the holiday adjustment schedule is still treated as a weekend and is therefore off-peak, because peak pricing applies only to Monday through Friday.
 - In auto mode, the Host uses the timestamp of the logged usage event (usually when that reply/attempt ended) to decide the period. A request that crosses a period boundary may differ from the final bill.
 
 ## Important limitations
@@ -77,9 +76,9 @@ The built-in rates and automatic period detection work with no configuration. To
 - After changing configuration or plugin code, reload/re-enable the row (or restart DSH) for the new rates to take effect. Old cost checkpoints are automatically replayed under the new configuration because the pricing fingerprint changed.
 - If DeepSeek changes its prices, either override them through `rates` or update the built-in rates in `pricing.js` and update the snapshot date.
 
-## Installation and location
+## Installation
 
-The source lives in `dsh-cost-meter-rmb/` in the current workspace and is installed into the current `desktop` profile as `dsh-cost-meter-rmb` through DSH's plugin installation flow. Disable or uninstall it from the **Plugins** page.
+Add it to the current `desktop` profile (`dsh-cost-meter-rmb`) following the DSH plugin installation procedure. Disable or uninstall it from the **Plugins** page.
 
 ## Development verification
 
