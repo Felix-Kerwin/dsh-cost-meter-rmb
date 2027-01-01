@@ -20,9 +20,11 @@ Within a turn, the latest usage sample for the same turn/step replaces the previ
 
 All amounts are stored and accumulated on the Host as integer **picoyuan** (1 CNY = 10¹² picoyuan), then rounded to 7 decimal places for display. This avoids cumulative floating-point error and keeps both per-turn and session totals at 7-place precision.
 
-## Built-in rates (snapshot 2026-12-24)
+## Built-in rates (snapshot 2027-01-02)
 
 Source: [DeepSeek API Docs — Models & Pricing](https://api-docs.deepseek.com/quick_start/pricing/). The table lists **peak** prices in CNY per million tokens.
+
+> Re-checked against the official pricing page on 2027-01-02: every CNY rate below is unchanged from the 2026-12-24 snapshot. Only the snapshot date and the billing-checkpoint configuration fingerprint were refreshed.
 
 | Model | Cache-hit input | Cache-miss input | Output |
 |---|---:|---:|---:|

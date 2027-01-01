@@ -7,8 +7,8 @@
  * is rounded, half up, to exactly seven decimal places of one yuan.
  */
 
-/** Official pricing page snapshot used by the bundled default rates. */
-export const PRICING_VERSION = '2026-12-24'
+/** Official pricing page snapshot used by the bundled default rates (re-verified 2027-01-02; values unchanged since 2026-12-24). */
+export const PRICING_VERSION = '2027-01-02'
 
 /** Time zone that defines DeepSeek's published peak and off-peak hours. */
 export const PRICING_TIME_ZONE = 'Asia/Shanghai'
